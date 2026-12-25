@@ -1,30 +1,23 @@
-MID Content Prepared for addition to README.md
+<a href="https://clickaround.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clickaround/.github/main/repos/image-generation-dark.png">
+    <img alt="Image Generation. Images and image-to-video." src="https://raw.githubusercontent.com/clickaround/.github/main/repos/image-generation-light.png">
+  </picture>
+</a>
 
-- [2026-04-25] New: http://168.107.56.106/clickaround/blog/2026-04-25-image-generation.html
+# image-generation
 
+AI image generation skills — Gemini NanoBanana and Seedance image-to-video.
 
+**100% FREE & Open Source (MIT).** Part of [ClickAround Creator Pro](https://github.com/clickaround/marketplace#pro-bundle) — all 7 packs + Discord + monthly Q&A for ₩59,000 lifetime.
 
-- [2026-05-01] New: http://168.107.56.106/clickaround/blog/2026-05-01-image-generation.html
+## Install
 
+```
+/plugin marketplace add https://github.com/clickaround/marketplace
+/plugin install image-generation@clickaround
+```
 
-- [2026-05-03] New: http://168.107.56.106/clickaround/blog/2026-05-03-image-generation.html
+## License
 
-
-- [2026-05-22] New: http://168.107.56.106/clickaround/blog/2026-05-22-image-generation.html
-
-
-- [2026-05-24] New: http://168.107.56.106/clickaround/blog/2026-05-24-image-generation.html
-
-
-- [2026-05-26] New: http://168.107.56.106/clickaround/blog/2026-05-26-image-generation.html
-
-
-- [2026-05-30] New: http://168.107.56.106/clickaround/blog/2026-05-30-image-generation.html
-
-
-- [2026-05-31] New: http://168.107.56.106/clickaround/blog/2026-05-31-image-generation.html
-
-
-## Latest posts
-
-- [2026-06-10] New: http://168.107.56.106/clickaround/blog/2026-06-10-image-generation.html
+MIT — clickaround8@gmail.com
